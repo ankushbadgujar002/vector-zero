@@ -4,10 +4,12 @@
   <h3>HIGH-VELOCITY 2D MULTIPLAYER TACTICAL JETPACK SHOOTER</h3>
 
   <p>
+    <a href="https://vector-zero.onrender.com">
+      <img src="https://img.shields.io/badge/▶_PLAY_LIVE-VECTOR--ZERO.ONRENDER.COM-00E676?style=for-the-badge" alt="Play Live" />
+    </a>
     <img src="https://img.shields.io/badge/MULTIPLAYER-WEBSOCKETS-00F0FF?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Multiplayer WebSockets" />
     <img src="https://img.shields.io/badge/REACT-TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="React & TypeScript" />
     <img src="https://img.shields.io/badge/PLATFORM-PC_%26_MOBILE-FF4655?style=for-the-badge" alt="PC and Mobile" />
-    <img src="https://img.shields.io/badge/STATUS-LIVE_SERVER-00E676?style=for-the-badge" alt="Live Server" />
   </p>
 
   <p>
@@ -15,17 +17,25 @@
     Drop into instant 4-letter operation lobbies, battle across six hazardous combat zones, or build your own arena from scratch.
   </p>
 
-  <h4>
-    <a href="https://vector-zero.onrender.com">▶ DEPLOY INTO LIVE ARENA (PLAY NOW)</a>
-  </h4>
+  <h2>
+    <a href="https://vector-zero.onrender.com">🚀 PLAY NOW — https://vector-zero.onrender.com</a>
+  </h2>
 </div>
+
+---
+
+## 🌐 Play Online (No Download Required)
+
+1. **Open the Live Arena:** **[https://vector-zero.onrender.com](https://vector-zero.onrender.com)** on PC or mobile browser.
+2. **Host or Join a Squad:** Click **Create Operation** to generate a **4-letter sector code**, or tap **Join Squad** and enter a friend's code to jump straight into combat.
+3. **First-Load Tip:** If the arena has been quiet for 15+ minutes, the free cloud server takes **~45 seconds** to spin up on the very first visit—once awake, matches run in real time with zero delay.
 
 ---
 
 ## ⚡ Core Combat Features
 
 * **Authoritative Real-Time Multiplayer:** Low-latency WebSocket physics and hit registration powered by a dedicated Node.js game server (`server.ts`).
-* **4-Letter Squad Lobbies:** Spin up a private operation room in one click and share your 4-letter sector code—friends join instantly from PC or mobile with zero account friction.
+* **4-Letter Squad Lobbies:** Spin up a private operation room in one click and share your 4-letter code—friends join instantly from desktop or mobile with zero account sign-up.
 * **6 Dynamic Combat Sectors:**
   * ⚛️ **Cyber Reactor** — High-voltage industrial core with vertical choke points
   * 🛰️ **Zero-G Orbital** — Low-gravity orbital platform built for aerial dogfights
