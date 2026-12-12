@@ -1,0 +1,6 @@
+{
+  "name": "[VECTOR ZERO]",
+  "description": "Real-time multiplayer 2D side-scrolling jetpack arena shooter with team deathmatch lobbies, weapon pickups, and cross-device desktop and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

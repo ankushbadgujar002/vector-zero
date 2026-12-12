@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", system-ui, sans-serif;
+  --font-sans: "Rajdhani", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100dvh;
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  button {
+    font-family: var(--font-display);
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-area-hud {
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-right: env(safe-area-inset-right, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  padding-left: env(safe-area-inset-left, 0px);
+}
+
+/* Tactical Material Surfaces */
+.bg-carbon-plate {
+  background-color: #0d1117;
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.025) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(0, 0, 0, 0.35) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(0, 0, 0, 0.35) 75%);
+  background-size: 8px 8px;
+  background-position: 0 0, 0 4px, 4px -4px, -4px 0;
+}
+
+.tactical-panel {
+  background: linear-gradient(165deg, rgba(28, 35, 45, 0.96) 0%, rgba(18, 23, 30, 0.97) 52%, rgba(13, 17, 23, 0.98) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.6),
+    0 20px 50px rgba(0, 0, 0, 0.65);
+}
+
+.hud-glass {
+  background: linear-gradient(180deg, rgba(16, 22, 30, 0.88) 0%, rgba(11, 15, 21, 0.92) 100%);
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(6, 182, 212, 0.03) 0px,
+    rgba(6, 182, 212, 0.03) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(34, 211, 238, 0.14),
+    0 6px 20px rgba(0, 0, 0, 0.48);
+}
+
+.chamfer-sm {
+  clip-path: polygon(
+    6px 0,
+    100% 0,
+    100% calc(100% - 6px),
+    calc(100% - 6px) 100%,
+    0 100%,
+    0 6px
+  );
+}
+
+.chamfer-md {
+  clip-path: polygon(
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%,
+    0 12px
+  );
+}
+
+.hazard-stripes {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(217, 119, 6, 0.85),
+    rgba(217, 119, 6, 0.85) 6px,
+    rgba(13, 17, 23, 0.92) 6px,
+    rgba(13, 17, 23, 0.92) 12px
+  );
+}
+
+.hazard-stripes-subtle {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(217, 119, 6, 0.2),
+    rgba(217, 119, 6, 0.2) 5px,
+    transparent 5px,
+    transparent 10px
+  );
+}
+
+/* AAA Tactical Military HUD Utilities */
+.hud-panel {
+  background-color: rgba(13, 17, 23, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  clip-path: polygon(
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%,
+    0 12px
+  );
+}
+
+.hud-button {
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background: linear-gradient(135deg, rgba(22, 30, 41, 0.92) 0%, rgba(13, 17, 23, 0.96) 100%);
+  border: 1px solid rgba(34, 211, 238, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(34, 211, 238, 0.28),
+    inset 2px 0 0 rgba(34, 211, 238, 0.55),
+    0 0 14px rgba(6, 182, 212, 0.18);
+  clip-path: polygon(
+    10px 0,
+    100% 0,
+    100% calc(100% - 10px),
+    calc(100% - 10px) 100%,
+    0 100%,
+    0 10px
+  );
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 120ms ease,
+    color 180ms ease;
+}
+
+.hud-button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(34, 211, 238, 0.18) 45%,
+    rgba(255, 255, 255, 0.14) 50%,
+    transparent 60%
+  );
+  transform: translateX(-115%);
+  transition: transform 360ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.hud-button:hover:not(:disabled)::before {
+  transform: translateX(115%);
+}
+
+.hud-button:hover:not(:disabled) {
+  border-color: rgba(34, 211, 238, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(165, 243, 252, 0.42),
+    inset 3px 0 0 rgba(34, 211, 238, 0.9),
+    0 0 22px rgba(6, 182, 212, 0.38);
+}
+
+.hud-button:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.scanline-overlay {
+  background-image:
+    repeating-linear-gradient(
+      -45deg,
+      rgba(226, 232, 240, 0.04) 0px,
+      rgba(226, 232, 240, 0.04) 1px,
+      transparent 1px,
+      transparent 10px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(34, 211, 238, 0.04) 0px,
+      rgba(34, 211, 238, 0.04) 1px,
+      transparent 1px,
+      transparent 4px
+    );
+}
